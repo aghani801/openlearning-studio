@@ -1,0 +1,16 @@
+{
+  "name": "openlearning-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node scripts/check.mjs",
+    "api": "node api/server.mjs",
+    "mcp": "node mcp/server.mjs"
+  }
+}

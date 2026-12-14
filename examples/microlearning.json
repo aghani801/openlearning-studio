@@ -1,0 +1,22 @@
+{
+  "maxMinutes": 7,
+  "lessons": [
+    {
+      "id": "M1",
+      "minutes": 5,
+      "objectives": [
+        "Recognize a suspicious message"
+      ],
+      "practice": true
+    },
+    {
+      "id": "M2",
+      "minutes": 12,
+      "objectives": [
+        "Report",
+        "Investigate"
+      ],
+      "practice": false
+    }
+  ]
+}
