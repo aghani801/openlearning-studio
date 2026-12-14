@@ -155,3 +155,14 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Local secrets and AI tool configuration
+.env
+.env.*
+!.env.example
+.mcp.json
+.claude/settings.local.json
+*.pem
+*.key
+*.p12
+*.pfx
