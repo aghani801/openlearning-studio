@@ -1,0 +1,3 @@
+# Context optimization benchmark
+
+Run `npm run benchmark` using Node 22+. The deterministic synthetic scenario compares raw UTF-8 text bytes before and after required-block retention, optional exact deduplication and priority-based selection. All required evidence must remain. This measures only text bytes and the selection manifest, not actual tokens, cost, speed or learning quality. The usage-cost operation takes caller-provided token counts and pricing. Real provider tokenizer integration, cache accounting, multilingual quality evaluation and model benchmarks remain future work. Never claim a fixed percentage of token savings from this demo.

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "openlearning-studio": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/openlearning-studio/mcp/server.mjs"
+      ]
+    }
+  }
+}

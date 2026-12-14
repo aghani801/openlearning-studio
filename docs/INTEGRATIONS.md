@@ -21,3 +21,7 @@ node cli.mjs context-budget < examples/context-budget.json
 ```
 
 Exit 0 means completed without blocking findings; 2 means blocked; 1 means invalid input. Reports go to stdout. No files modified.
+
+## Optional MCP
+
+See [MCP adapter](MCP.md) and the example config in integrations/. Manually opt in; no automatic server startup by the plugin.

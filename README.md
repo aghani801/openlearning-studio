@@ -41,3 +41,7 @@ The example alignment report intentionally flags a missing assessment. No third-
 ## Design principles
 
 Preserve evidence, make findings reproducible, use least privilege, keep private content local and separate machine checks from human judgment. Use fictional examples. No proprietary client material or copied third-party skill collections. MIT license. Contributions and reproducible issue reports welcome.
+
+## Experimental MCP and context benchmark
+
+[Local MCP adapter](docs/MCP.md) exposes the eight read-only checks over legacy stdio. Run `npm run mcp` or inspect the optional config in `integrations/`. Run `npm run benchmark` for a reproducible synthetic context selection experiment. [Benchmark scope](docs/BENCHMARKS.md). Neither native host compatibility nor real token savings is certified.
