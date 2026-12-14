@@ -1,0 +1,11 @@
+{
+  "name": "openlearning-studio",
+  "version": "0.1.0",
+  "description": "Local-first eLearning workflows, specialist agents and quality checks",
+  "author": {
+    "name": "OpenLearning Tools contributors"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/aghani801/openlearning-studio",
+  "homepage": "https://github.com/aghani801/openlearning-studio"
+}

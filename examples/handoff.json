@@ -1,0 +1,16 @@
+{
+  "taskId": "fictional-01",
+  "artifactIds": [
+    "storyboard-01"
+  ],
+  "evidenceIds": [
+    "source-01"
+  ],
+  "findings": [
+    "One objective lacks a practice item."
+  ],
+  "unresolved": [
+    "Confirm reporting channel with SME."
+  ],
+  "humanReview": "pending"
+}

@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "name": "Evidence-first course production",
+  "mode": "human-coordinated",
+  "stages": [
+    {
+      "id": "analysis",
+      "roles": [
+        "learning-architect",
+        "evidence-reviewer"
+      ],
+      "gate": "Human approves brief and source list"
+    },
+    {
+      "id": "design",
+      "roles": [
+        "storyboard-designer",
+        "assessment-designer",
+        "microlearning-designer"
+      ],
+      "gate": "Objective coverage and SME review"
+    },
+    {
+      "id": "build",
+      "roles": [
+        "storyline-engineer",
+        "rise-designer",
+        "scenario-engineer",
+        "multimedia-designer"
+      ],
+      "gate": "Prototype and manual tests"
+    },
+    {
+      "id": "adapt",
+      "roles": [
+        "localization-reviewer",
+        "contextualization-specialist"
+      ],
+      "gate": "Local SME and language review"
+    },
+    {
+      "id": "verify",
+      "roles": [
+        "accessibility-reviewer",
+        "offline-engineer",
+        "lms-engineer"
+      ],
+      "gate": "Real-device, assistive technology and LMS tests"
+    },
+    {
+      "id": "release",
+      "roles": [
+        "release-reviewer"
+      ],
+      "gate": "Explicit human approval; no automatic publish"
+    }
+  ],
+  "crossCutting": [
+    "context-budgeter"
+  ],
+  "handoffRequired": [
+    "taskId",
+    "artifactIds",
+    "evidenceIds",
+    "findings",
+    "unresolved",
+    "humanReview"
+  ]
+}
