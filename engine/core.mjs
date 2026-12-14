@@ -65,4 +65,19 @@ function microlearning(x){
  return report('microlearning',f,{totalMinutes:total,lessons:lessons.size,limitation:'Targets are user-configured heuristics, not proof of effective learning.'});
 }
 export const operations=Object.freeze({alignment,localization,branching,offline,'context-budget':contextBudget,'usage-cost':usageCost,release,microlearning});
-export function run(operation,input){if(typeof operation!=='string'||!Object.hasOwn(operations,operation))fail('Unknown operation');if(!obj(input))fail('Input must be an object');return operations[operation](input)}
+// Keep the public catalog for compatibility; never invoke a property selected by input.
+export function run(operation,input){
+ if(typeof operation!=='string'||!Object.hasOwn(operations,operation))fail('Unknown operation');
+ if(!obj(input))fail('Input must be an object');
+ switch(operation){
+  case 'alignment': return alignment(input);
+  case 'localization': return localization(input);
+  case 'branching': return branching(input);
+  case 'offline': return offline(input);
+  case 'context-budget': return contextBudget(input);
+  case 'usage-cost': return usageCost(input);
+  case 'release': return release(input);
+  case 'microlearning': return microlearning(input);
+  default: return fail('Unknown operation');
+ }
+}
